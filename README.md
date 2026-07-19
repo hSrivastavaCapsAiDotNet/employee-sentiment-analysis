@@ -29,7 +29,7 @@ check `git status` to ensure no employee data is included.
 After the project has a GitHub URL, use:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/employee-sentiment-analysis.git
+git clone https://github.com/hSrivastavaCapsAiDotNet/employee-sentiment-analysis.git
 cd employee-sentiment-analysis
 ```
 
