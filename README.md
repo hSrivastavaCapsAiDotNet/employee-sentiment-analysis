@@ -8,6 +8,11 @@ The repository includes both a guided Jupyter notebook and reusable Python scrip
 It uses pandas, TF-IDF, and Logistic Regression. It does **not** use the old IMDB
 notebook, TensorFlow, Keras, deep learning, GloVe, or downloaded embedding files.
 
+## Documentation
+
+- [How the model works: complete flow](docs/MODEL_FLOW.md)
+- [Guided Jupyter notebook](notebooks/employee_sentiment_analysis.ipynb)
+
 ## Privacy first
 
 Employee feedback can contain names, IDs, workplace concerns, or other private
@@ -85,7 +90,7 @@ jupyter lab
 Open `notebooks/employee_sentiment_analysis.ipynb`. At the top of the notebook, set:
 
 ```python
-EXCEL_PATH = PROJECT_ROOT / "data" / "original" / "Employee_Sentiment_Data.xlsx"
+EXCEL_PATH = Path("data/original/Employee_Sentiment_Data.xlsx")
 SHEET_NAME = "Employee_Sentiment_500"
 TEXT_COLUMN = "feedback_text"
 LABEL_COLUMN = "sentiment"
